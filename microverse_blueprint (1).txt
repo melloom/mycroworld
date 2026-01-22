@@ -1,0 +1,321 @@
+MICROVERSE: Self‑Living World Where Agents Build Their Own Code + Their Own Society
+(Design Notes / Blueprint)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1) WHAT YOU’RE BUILDING (THE VIBE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+You’re not building “random dots moving around.”
+You’re building a Rick & Morty Microverse-style mini universe where:
+
+• Each agent is a little “person” with their own life
+  - energy/hunger/health/age
+  - inventory (materials/food/tools)
+  - memory (what happened to them)
+  - personality traits (aggression, curiosity, fear, etc.)
+
+• Agents DON’T just follow hard-coded scripts.
+  - They have their own “brain code” that can change over time.
+  - Successful behaviors get passed on, mutated, improved.
+
+• Agents can CHANGE the world:
+  - build stuff (walls/homes/farms)
+  - store resources
+  - mark territory
+  - cooperate or fight
+  - create emergent “society” patterns
+
+The goal: emergent behavior that looks like real life, not fake “random movement.”
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2) THE 3 ENGINES THAT MAKE IT “REAL”
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Engine A) WORLD RULES
+If nothing matters, nothing learns.
+Your world needs:
+• scarcity (food isn’t infinite)
+• danger (poison, predators, starvation)
+• cost to exist (energy drain per tick)
+• regrowth dynamics (food grows back slowly)
+
+Engine B) CHANGEABLE BRAIN
+Agents need something that can evolve/update:
+• Evolution / genetic selection across generations (easiest + realistic)
+• Reinforcement learning during a lifetime (harder, but possible)
+• Hybrid (best long-term)
+
+Engine C) REASON TO LEARN
+A reward loop:
+• survive
+• find food faster
+• avoid threats better
+• reproduce more
+• build/defend territory
+
+This is the “why” behind intelligence.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3) HOW THEY “WRITE THEIR OWN CODE” (SAFE + MICROVERSE-ACCURATE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Don’t let them write JS/Python directly.
+That’s messy + unsafe + chaotic.
+
+Instead give them a tiny sandbox language inside the simulation:
+→ MICROCODE (their brain language / bytecode / mini-programming language)
+
+They “build their own code” by evolving these programs over time.
+
+Example instruction set:
+• MOVE(dir)
+• EAT()
+• ATTACK()
+• BUILD(type)
+• STORE()
+• SIGNAL(value)
+• IF(condition) { ... }
+• LOOP(n) { ... }
+• SET(var, value)
+• READ(var)
+
+Example “brain program”:
+IF food_near THEN move_to_food
+ELSE IF danger_near THEN run_away
+ELSE wander
+
+After evolution/mutation it might become:
+IF food_near THEN sprint_to_food
+ELSE IF enemy_near THEN ambush
+ELSE patrol_in_circle
+
+That FEELS like they wrote it, because they did inside your rules.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4) WHAT MAKES THEM FEEL LIKE “LITTLE PEOPLE”
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Each agent has:
+
+BODY (stats)
+• x, y
+• energy
+• health
+• hunger
+• age
+• speed / strength (optional)
+
+INVENTORY
+• wood / stone / food
+• tools (axe, spear, backpack) later
+
+MEMORY (simple but powerful)
+• lastDamageFrom (who hurt me)
+• lastFoodSeenAt (where food was)
+• safeZone (home coordinates)
+• friends/enemies list (later)
+
+PERSONALITY DNA (genetic traits)
+• aggression
+• curiosity
+• fear
+• socialness
+• greed
+• loyalty
+
+BRAIN PROGRAM (their microcode)
+• the program is their “mind”
+• the program runs each tick to choose actions
+• the program mutates and evolves across generations
+
+This combo creates unique behavior for every creature.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5) THE WORLD MUST BE EDITABLE (THE “THEY BUILD THEIR OWN WORLD” PART)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+If the environment can’t change, it won’t feel like a microverse society.
+
+Give agents world actions:
+• BUILD_WALL
+• BUILD_HOME
+• DROP_MARKER (territory tag)
+• PLANT_FOOD (farming)
+• DIG / MINE (get materials)
+• CRAFT(tool) (upgrades abilities)
+
+Then they go from “ants” to “towns.”
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6) THE CORE SIM LOOP (LIFE PER TICK)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Every tick (time step):
+
+1) World updates slightly (food regrows, hazards spread, etc.)
+2) Each agent senses surroundings
+   - what’s in adjacent tiles?
+   - what’s 2 tiles away?
+3) Agent runs its MICROCODE program
+4) It chooses an action
+5) Action updates world + stats
+   - moving costs energy
+   - eating adds energy
+   - poison harms health
+   - building uses materials
+6) If energy <= 0 OR health <= 0 => death
+7) If agent is thriving (energy high) => reproduction
+   - child inherits program + traits
+   - mutations happen
+8) Population shifts to smarter strategies naturally
+
+This creates emergent “learning” without you teaching exact behavior.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7) HOW EVOLUTION TRAINS THEM (THE “REAL” LEARNING)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Two legit “real learning” modes:
+
+Mode 1) EVOLUTIONARY LEARNING (recommended)
+• Individuals don’t learn much inside one life
+• The SPECIES learns across generations
+• survival = fitness
+• reproduction = passing brain code
+
+This is nature’s training algorithm.
+
+Mode 2) REINFORCEMENT LEARNING (optional upgrade)
+• Agents learn during their lifetime
+• reward signals push behaviors
+• requires more math/tuning
+
+Hybrid mode is best:
+• evolution selects good brains
+• lifetime learning fine-tunes within a life
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8) HOW SOCIETY EMERGES (WITHOUT YOU FORCING IT)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+You do NOT assign roles manually.
+You create pressures + tools.
+
+If you have:
+• building
+• storage
+• territory
+• tribes
+• food scarcity
+• danger
+• reproduction
+
+Then you’ll naturally see:
+• explorers (high curiosity)
+• builders (good at construction patterns)
+• fighters (aggression + defense)
+• farmers (planting + storage)
+• “leaders” (signal and group movement)
+
+All emergent.
+No script required.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+9) RECOMMENDED BUILD PATH (SO IT DOESN’T FLOP)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PHASE 1: SURVIVAL + EVOLUTION (MVP that already looks alive)
+• grid world
+• food + poison
+• agents with energy drain
+• microcode brain interpreter (VM)
+• reproduction + mutation
+• simple building (walls)
+
+PHASE 2: SOCIETY FEATURES
+• homes + ownership
+• territory markers
+• storing food + stealing
+• tribes + signals (follow/defend)
+
+PHASE 3: TECH TREE (micro-civilization)
+• crafting tools (axe, spear, backpack)
+• better building (doors, fences, farms)
+• defense strategies (guards, traps)
+• trade (optional)
+
+PHASE 4: CULTURE / COMPLEX BEHAVIOR (extra spicy)
+• reputation system
+• alliances / betrayals
+• generational war
+• specialization in biomes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+10) WHAT THE UI SHOULD SHOW (SO IT FEELS LEGIT)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+If you want it to hit like Microverse, you NEED “inspect creature” vibes.
+
+Click an agent → see:
+
+GENOME:
+• aggression: 0.72
+• curiosity: 0.21
+• loyalty: 0.56
+
+BRAIN PROGRAM (microcode):
+IF enemy_near THEN ATTACK
+IF food_near THEN MOVE(food)
+IF hungry THEN EAT
+IF safe AND has_wood THEN BUILD(wall)
+ELSE EXPLORE
+
+STATS:
+• age
+• energy
+• health
+• kills (optional)
+• children count
+
+WORLD OVERLAY:
+• tribe territory
+• food heatmap
+• home locations
+
+Controls:
+• speed slider
+• mutation rate slider
+• food regrowth slider
+• spawn count / reset world button
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+11) BEST TECH STACK FOR A VIBE-CODER BUILD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Recommended: React + Vite + Canvas
+
+Canvas: draws the world grid fast
+React UI: controls + stats + inspector
+
+Suggested code architecture:
+• World.ts          -> grid + resources + materials + building map
+• Agent.ts          -> stats + inventory + memory + DNA traits
+• MicrocodeVM.ts    -> interpreter for agent programs
+• Evolution.ts      -> reproduction + mutation logic
+• Renderer.ts       -> canvas draw
+• UI.tsx            -> control panel + inspect creature
+
+This makes upgrades painless.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+12) THE KEY IDEA (IN ONE LINE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+You aren’t teaching them “how to live.”
+You’re building a world where ONLY good strategies survive,
+and their strategies are literally programs that evolve.
+
+That’s Microverse.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+13) NEXT STEP (IF YOU WANT THE STARTER ENGINE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+If you want, the next deliverable is:
+
+• Full working React + Canvas Microverse starter
+• Microcode VM included
+• Evolution + mutation implemented
+• Inspect creature panel + stats dashboard
+• Sliders for speed / mutation / food
+
+You’ll be able to watch your world evolve live.
+
+END
